@@ -1,0 +1,4 @@
+@EndUserText.label: 'Test cal service'
+define service ZSVR_CALDEMO_DK {
+  expose C_GregorianCalSglDateFuncVH;
+}
